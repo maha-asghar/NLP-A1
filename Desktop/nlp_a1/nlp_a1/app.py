@@ -1,4 +1,5 @@
-# updated for longer story generation
+# updated app.py
+
 from fastapi import FastAPI
 from pydantic import BaseModel
 from model import generate_story
